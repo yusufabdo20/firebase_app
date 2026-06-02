@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1042959245170",
+    "project_id": "fir-apptest-27ef8",
+    "storage_bucket": "fir-apptest-27ef8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1042959245170:android:cba4d5866a028b7eef07eb",
+        "android_client_info": {
+          "package_name": "com.example.firebase_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAO5BCjISAc4peq_P3P5DEt9_sQwIHpwiQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
